@@ -2,7 +2,7 @@
   "name": "apod",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://AtarashiTomodachi.github.io/",
+  "homepage": "https://AtarashiTomodachi.github.io/astronomy-pictures-gallery",
   "type": "module",
   "scripts": {
     "predeploy": "npm run build",
